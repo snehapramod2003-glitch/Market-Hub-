@@ -59,7 +59,7 @@ def seed_data():
     
     print("Seeding products...")
     products_data = [
-        {'name': 'iPhone 15 Pro Max', 'slug': 'iphone-15-pro-max', 'category': 'electronics', 'brand': 'apple', 'price': 1199, 'original_price': 1299, 'stock': 50, 'is_featured': True, 'image': 'https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-max-black-titanium-select?wid=400&hei=400&fmt=jpeg'},
+        {'name': 'iPhone 15 Pro Max', 'slug': 'iphone-15-pro-max', 'category': 'electronics', 'brand': 'apple', 'price': 1199, 'original_price': 1299, 'stock': 50, 'is_featured': True, 'image': 'iphone.jpeg'},
         {'name': 'Samsung Galaxy S24 Ultra', 'slug': 'samsung-galaxy-s24-ultra', 'category': 'electronics', 'brand': 'samsung', 'price': 1299, 'original_price': 1399, 'stock': 45, 'is_featured': True, 'image': 'https://images.samsung.com/is/image/samsung/p6pim/levant/2401/gallery/levant-galaxy-s24-ultra-sm-s928-sm-s928bzgcmea-539523688'},
         {'name': 'MacBook Pro 16"', 'slug': 'macbook-pro-16', 'category': 'electronics', 'brand': 'apple', 'price': 2499, 'original_price': 2699, 'stock': 30, 'is_featured': True, 'image': 'https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/mbp16-spacegray-select-202301?wid=400&hei=400&fmt=jpeg'},
         {'name': 'Sony WH-1000XM5 Headphones', 'slug': 'sony-wh-1000xm5', 'category': 'electronics', 'brand': 'sony', 'price': 349, 'original_price': 399, 'stock': 100, 'is_featured': True, 'image': 'https://m.media-amazon.com/images/I/61+btxzpfDL._AC_SL1500_.jpg'},
